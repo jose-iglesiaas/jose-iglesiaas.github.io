@@ -1,132 +1,292 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>José Iglesias Hernández · Web Developer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="img/ico.png" type="image/png">
-</head>
-<body>
-    <header>
-        <a href="https://github.com/jose-iglesiaas" target="_blank" rel="noopener noreferrer"><img src="img/ico.png" alt="Logo of José Iglesias Hernández"></a>
-        <div class="nameandocc">
-            <h1>José Iglesias Hernández</h1>
-            <h2>Web Developer Student</h2>
-        </div>
-    </header>
-    <main>
-        <section>
-        <h3>Profile</h3>
-        <p>I am a Web Development student at IES Venancio Blanco in Salamanca, with a strong interest in full-stack development.</p>
-        <p>I am passionate about building end-to-end solutions, from designing robust databases to implementing server-side logic with PHP and crafting responsive frontends. 
-            Through my academic background and professional internships, I have developed a strong curiosity for continuous learning and a readiness to tackle any technical 
-            challenge that comes my way. I enjoy creating efficient software and setting up optimal development environments from scratch.</p>
-        </section>
-        <section>
-        <h3>Beyond the Code</h3>
-        <p>
-            Beyond writing code, I consider myself a highly responsible, adaptable, and problem-solving professional. My experience working in real corporate environments 
-            has taught me the immense value of clear communication and collaboration. I am a strong team player, always eager to listen to different perspectives, 
-            support my colleagues, and contribute proactive solutions. I am driven by a strong desire to learn from those around me and am fully prepared to take on 
-            new projects and add tangible value to any team I join.
-        </p>
-        </section>
-        <section>
-        <h3>Tech Stack</h3>
-        <ul>
-            <li>HTML, CSS</li>
-            <li>JavaScript</li>
-            <li>PHP</li>
-            <li>SQL</li>
-            <li>Shell Script</li>
-            <li>Microsoft Power Platform (Power Apps, Power Automate)</li>
-        </ul>
-        </section>
-        <section>
-        <h3>Languages</h3>
-        <ul>
-            <li>Spanish (native)</li>
-            <li>English (intermediate)</li>
-        </ul>
-        </section>
-        <section>
-        <h3>Contact</h3>
-        <p>Feel free to connect with me:</p>
-        <ul>
-            <li><a href="https://github.com/jose-iglesiaas" target="_blank" rel="noopener noreferrer"><img src="img/github.png" alt="Logo GitHub"> GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/jos%C3%A9-iglesias-hern%C3%A1ndez-b68237266/" target="_blank" rel="noopener noreferrer"><img src="img/linkedln.png" alt="Logo LinkedIn"> LinkedIn</a></li>
-        </ul>
-        </section>
-        <section>
-            <h3>Personal Projects</h3>
-            <p>These are my personal projects:</p>
-            <ul>
-                <li>
-                    <a href="https://jose-iglesiaas.github.io/integer-calculator/" target="_blank" rel="noopener noreferrer">
-                    <img src="img/intcalc.png" alt="Logo Integer Calculator"><strong>Integer Calculator</strong></a>
-                    <ul>
-                        <li>
-                            A simple web application for performing integer calculations. It was developed using three core web technologies
-                            <ul>
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                            </ul>
-                        </li>
-                        <li>This was my first project using JavaScript.</li>
-                    </ul>
-                </li>
-                <li>
-                    <a href="https://jose-iglesiaas.github.io/capitalchecker/" target="_blank" rel="noopener noreferrer">
-                    <img src="img/capitalchecker.png" alt="Logo CapitalChecker"><strong>CapitalChecker</strong></a>
-                    <ul>
-                        <li>
-                            A front-end web application built with vanilla JavaScript that simulates buying and selling IT hardware. 
-                            It features real-time capital tracking, input validation, and an automated transaction history generated 
-                            dynamically via DOM manipulation.
-                        </li>
-                    </ul>
-                </li>
-            </ul>
-        </section>
-        <section>
-            <h3>Education</h3>
-            <ul>
-                <li>Microcomputer Systems and Networks (Intermediate Degree) · Misioneras de la Providencia (2022 - 2024)</li>
-                <li>Web Development (Superior Degree) · IES Venancio Blanco (2024 - Present) </li>
-            </ul>
-        </section>
-        <section>
-            <h3>Experience</h3>
-            <ul>
-                <li>
-                    <b>Meaningful Data · April 2024 - June 2024 · Internship</b>
-                        <ul>
-                            <li>
-                                Developed a Bash script to automate software 
-                                installation and configuration in Ubuntu-based Linux environments, managing versions 
-                                and dependencies to ensure system consistency.
-                            </li>
-                        </ul>
-                </li>
-                <li>
-                    <b>NTT DATA · February 2026 - May 2026 · Internship</b>
-                        <ul>
-                            <li>
-                                Collaborated in the development of digital solutions using Microsoft Power Platform 
-                                (Power Apps, Power Automate), creating applications and automated workflows to optimize 
-                                internal processes and improve productivity.
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>José Iglesias Hernández · Desarrollador Web</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-                            </li>
-                        </ul>
-                </li>
+  <body>
+    <header>
+      <h1>José Iglesias</h1>
+      <nav>
+        <ul>
+          <li>
+            <a
+              href="https://jose-iglesiaas.github.io/integer-calculator/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Integer Calculator
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://jose-iglesiaas.github.io/capitalchecker/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Capital Checker
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <button><a href="#projects">Ir a proyectos</a></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2>
+          Estoy aprendiendo a crear webs, y esta también es parte del camino.
+        </h2>
+        <h3>
+          Soy José, estudiante de DAW en Salamanca. Aquí puedes conocerme, ver
+          qué estoy aprendiendo y echar un vistazo a lo que he ido creando.
+        </h3>
+        <h3 class="ies">
+          <a href="#aboutme">Echa un vistazo ↓</a>
+        </h3>
+      </section>
+
+      <section class="aboutme" id="aboutme">
+        <h2>Sobre mí</h2>
+        <div class="grid-aboutme">
+          <article>
+            <p>
+              Me llamo José Iglesias Hernández. Soy estudiante de Desarrollo de
+              Aplicaciones Web en el IES Venancio Blanco de Salamanca. Me
+              interesa crear páginas desde cero, especialmente cuidar su diseño
+              y la experiencia de quien las utiliza. Estoy reforzando mis
+              conocimientos con proyectos propios, sobre todo con JavaScript.
+            </p>
+          </article>
+
+          <article>
+            <p>
+              Mi formación y mis prácticas me han permitido conocer distintas
+              herramientas y formas de trabajar. Me considero una persona
+              responsable, adaptable y con ganas de colaborar. Quiero seguir
+              aprendiendo y ganar experiencia desarrollando proyectos web.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="language">
+        <h2>Tecnologías que utilizo</h2>
+        <p>Actualmente, estas son las tecnologías que utilizo:</p>
+
+        <div class="grid-language">
+          <article>
+            <h3>Lenguajes de marcas</h3>
+            <h4>HTML5</h4>
+            <p>
+              HTML5 es la base de cualquier página web. Me permite estructurar y
+              organizar el contenido de forma clara mediante etiquetas
+              semánticas, que facilitan la accesibilidad, el mantenimiento y la
+              comprensión del código. Es el punto de partida para desarrollar
+              páginas bien organizadas y funcionales.
+            </p>
+
+            <h4>CSS3</h4>
+            <p>
+              CSS3 permite dar personalidad e identidad visual a las páginas
+              web. Con este lenguaje puedo trabajar los colores, las
+              tipografías, las distribuciones, las animaciones y la adaptación a
+              diferentes dispositivos. Es una de las partes que más me interesa
+              del desarrollo web, ya que disfruto creando diseños atractivos,
+              cuidando los detalles y mejorando la experiencia del usuario.
+            </p>
+          </article>
+
+          <article>
+            <h3>Frontend</h3>
+            <h4>JavaScript</h4>
+            <p>
+              JavaScript transforma una página web estática en una experiencia
+              interactiva y dinámica. Con él puedo añadir funcionalidades,
+              gestionar eventos, validar formularios y modificar elementos de la
+              página. Además, complementa HTML y CSS para crear proyectos web
+              más completos y mejorar la experiencia del usuario.
+            </p>
+          </article>
+          <article>
+            <h3>En proceso de aprendizaje</h3>
+            <h4>PHP</h4>
+            <p>
+              PHP me está acercando al desarrollo del lado del servidor. Se
+              utiliza para procesar formularios, gestionar información y generar
+              contenido dinámico. Ahora estoy aprendiendo sus fundamentos y cómo
+              puede trabajar junto con HTML.
+            </p>
+            <h4>Tailwind CSS</h4>
+            <p>
+              Con Tailwind CSS estoy explorando otra forma de diseñar páginas
+              web: aplicar clases de utilidad directamente en el HTML para
+              definir colores, espacios y distribuciones. Me interesa aprender a
+              crear interfaces adaptables con este enfoque.
+            </p>
+          </article>
+        </div>
+        <div class="images-language">
+          <img src="img/html5.webp" alt="Logo HTML5" />
+          <img src="img/css.png" alt="Logo CSS" />
+          <img src="img/js.webp" alt="Logo JavaScript" />
+        </div>
+
+        <p class="nota">
+          Actualmente estoy centrado en aprender y consolidar las bases del
+          desarrollo web con HTML5, CSS3 y JavaScript, las tecnologías que
+          utilizo en mis proyectos. También estoy empezando a aprender PHP y
+          Tailwind CSS para ampliar mis conocimientos progresivamente. Mi
+          objetivo es comprender bien los fundamentos antes de avanzar hacia
+          herramientas más complejas y desarrollar proyectos cada vez más
+          completos.
+        </p>
+      </section>
+
+      <section class="contact">
+        <h2>Contacto</h2>
+        <p>Utilizo estas plataformas:</p>
+
+        <div class="grid-contact">
+          <a
+            href="https://github.com/jose-iglesiaas"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <figure>
+              <img src="img/github.webp" alt="Logo Github" />
+              <figcaption>GitHub</figcaption>
+            </figure>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/jos%C3%A9-iglesias-hern%C3%A1ndez-b68237266/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <figure>
+              <img src="img/linkedin.webp" alt="Logo LinkedIn" />
+              <figcaption>LinkedIn</figcaption>
+            </figure>
+          </a>
+
+          <a
+            href="https://www.instagram.com/jose_iglesiaas/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <figure>
+              <img src="img/instagram.png" alt="Logo Instagram" />
+              <figcaption>Instagram</figcaption>
+            </figure>
+          </a>
+
+          <a
+            href="https://x.com/jose_iglesiaas"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <figure>
+              <img src="img/x.webp" alt="Logo X" />
+              <figcaption>X</figcaption>
+            </figure>
+          </a>
+        </div>
+
+        <p>
+          Presiona en cualquiera de ellas, ¡contacta conmigo sin compromiso!
+        </p>
+      </section>
+
+      <section class="projects" id="projects">
+        <h2>Proyectos personales</h2>
+        <p>Por el momento, he realizado estos proyectos:</p>
+
+        <div class="grid-projects">
+          <article>
+            <a
+              href="https://jose-iglesiaas.github.io/integer-calculator/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="img/intcalc.png" alt="Logo Integer Calculator" />
+            </a>
+            <div>
+              <h3>Integer Calculator</h3>
+              <p>
+                Consiste en una aplicación web sencilla para realizar cálculos
+                enteros, creada con HTML, CSS y JavaScript. Fue mi primera
+                aplicación creada con estas 3 tecnologías.
+              </p>
+            </div>
+          </article>
+          <article>
+            <a
+              href="https://jose-iglesiaas.github.io/capitalchecker/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="img/capitalchecker.png" alt="Logo Capital Checker" />
+            </a>
+            <div>
+              <h3>Capital Checker</h3>
+              <p>
+                Consiste en una aplicación web creada con JavaScript básico que
+                simula la compra y venta de hardware de TI. Cuenta con
+                seguimiento de capital en tiempo real, validación de entrada y
+                un historial de transacciones automatizado generado
+                dinámicamente mediante manipulación del DOM.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p>Presionando sobre sus logos, podrás conocerlos.</p>
+      </section>
+
+      <section class="studies">
+        <h2>Mis estudios e idiomas:</h2>
+
+        <div class="grid-studies">
+          <article>
+            <h3>Estudios</h3>
+            <ul>
+              <li>
+                Grado Medio de Sistemas Microinformáticos y Redes - Misioneras
+                de la Providencia (2022 - 2024).
+              </li>
+              <li>
+                Grado Superior de Desarrollo de Aplicaciones Web - IES Venancio
+                Blanco (2024 - presente).
+              </li>
             </ul>
-        </section>
+          </article>
+
+          <article>
+            <h3>Idiomas</h3>
+            <ul>
+              <li>Español.</li>
+              <li>Inglés (intermedio)</li>
+            </ul>
+          </article>
+        </div>
+      </section>
     </main>
+
+    <div class="line"></div>
+
     <footer>
-        <p>2026 · José Iglesias Hernández</p>
-        <p>This website was created with pure HTML and CSS.</p>
+      <p>2026 · José Iglesias</p>
     </footer>
-</body>
+  </body>
 </html>
